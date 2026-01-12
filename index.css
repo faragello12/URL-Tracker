@@ -1,0 +1,48 @@
+body {
+    margin: 0 auto;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 302px;
+}
+
+label {
+    color: #80F;
+    font-weight: 900;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #80F;
+    margin-bottom: 4px;
+}
+
+button {
+    background: #80F;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid #80F;
+    font-weight: bold;
+}
+
+#delete-btn {
+    background: white;
+    color: #80F;
+}
+
+ul {
+    margin-top: 20px;
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin-top: 5px;
+}
+
+a {
+    color: #80F;
+}
+
+
